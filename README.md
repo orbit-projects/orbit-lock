@@ -36,6 +36,11 @@ The capability package has no database, Redis dependency, local fake lock, or im
 loop. See `orbit-cache-redis[lock]` for the optional Redis adapter and its topology-specific limitations.
 This package is in alpha and its public API is not stable.
 
+## Compatibility and upgrades
+
+The package supports Python 3.11 through 3.14. The lease contract may change before 1.0; review the
+[changelog](CHANGELOG.md) and the installed adapter's compatibility guidance when upgrading.
+
 ## Documentation
 
 The package-specific guides cover [architecture](docs/architecture/overview.md), [operations and security](docs/operations/README.md), and [development](docs/development/README.md), with [security guidance](docs/security/overview.md). The [documentation index](docs/README.md) links to the full package overview and project policies.
