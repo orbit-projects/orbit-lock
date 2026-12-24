@@ -3,8 +3,10 @@
 `orbit-lock` defines a provider-neutral asynchronous lease contract. Install a provider adapter
 separately to use leases:
 
+From the Orbit workspace root, install the package with:
+
 ```bash
-python -m pip install orbit-lock
+python -m pip install -e ./orbit-lock
 ```
 
 Providers expose `LockProvider.try_acquire(resource, ttl_ms=...)`. Acquisition is non-blocking and
